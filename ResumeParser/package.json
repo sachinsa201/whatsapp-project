@@ -1,0 +1,19 @@
+{
+  "name": "resumeparser",
+  "version": "1.0.0",
+  "description": "All-in-one script for Resume Parser project",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start:backend": "cd whatsapp-backend && node server.js",
+    "start:frontend": "cd whatsapp-frontend && npm start",
+    "start:ngrok": "ngrok http 4000 --log=stdout",
+    "start": "concurrently \"npm run start:backend\" \"npm run start:frontend\" \"npm run start:ngrok\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [],
+  "author": "Your Name",
+  "license": "ISC"
+}
